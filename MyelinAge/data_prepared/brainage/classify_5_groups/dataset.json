@@ -1,0 +1,23 @@
+{
+    "subject_col": "image_id",
+    "label_col_clas": "myelin_group",
+  
+    "classes": {
+      "0": "0-4",
+      "1": "5-9",
+      "2": "10-12",
+      "3": "13-24",
+      "4": "25-36"
+    },
+  
+    "img_files": [
+      "t2.nii.gz",
+      "t1.nii.gz"
+    ],
+  
+    "crop_size_2d": [224, 224],
+    "crop_size_2d_tiles": [170, 170],
+    "crop_size_3d": [112, 144, 112]
+  
+  }
+  

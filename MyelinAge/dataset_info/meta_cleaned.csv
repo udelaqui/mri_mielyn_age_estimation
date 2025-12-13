@@ -1,0 +1,834 @@
+image_id;myelinisation;age;age_corrected;doctor_predicted_age;diagnosis;group;diagnosis_clean
+s0001;normal;22;22;22;normal;train;normal
+s0002;normal;29;29;29;normal;train;normal
+s0003;normal;4;4;4;normal;train;normal
+s0004;normal;0;0;0;normal;train;normal
+s0005;normal;0;0;0;normal;train;normal
+s0006;normal;17;17;17;normal;train;normal
+s0007;normal;0;0;0;premature;train;premature
+s0008;normal;36;36;36;normal;train;normal
+s0009;normal;5;5;5;normal;train;normal
+s0010;normal;36;36;36;normal;train;normal
+s0011;normal;25;25;25;normal;train;normal
+s0012;normal;23;23;23;normal;train;normal
+s0013;normal;18;18;18;normal;train;normal
+s0014;normal;18;18;18;normal;train;normal
+s0015;normal;27;27;27;normal;train;normal
+s0016;normal;19;19;19;normal;train;normal
+s0017;normal;28;28;28;normal;train;normal
+s0018;normal;32;32;32;postoperative;train;postoperative
+s0019;normal;7;7;7;normal;train;normal
+s0020;normal;32;32;32;normal;train;normal
+s0021;normal;17;17;17;Leigh Syndrome;train;leigh syndrome
+s0022;normal;14;14;14;normal;train;normal
+s0023;normal;26;26;26;normal;train;normal
+s0024;normal;0;0;0;normal;train;normal
+s0025;normal;7;7;7;normal;train;normal
+s0026;normal;20;20;20;normal;train;normal
+s0027;normal;0;0;0;brain oedem;train;edema
+s0028;normal;8;8;8;normal;train;normal
+s0029;normal;8;8;8;heterotopia;train;heterotopia
+s0030;normal;5;5;5;normal;train;normal
+s0031;normal;35;35;35;normal;train;normal
+s0032;normal;0;0;0;normal;train;normal
+s0033;normal;31;31;31;normal;train;normal
+s0034;normal;3;3;3;polymicroglia;train;polymicrogyria
+s0035;normal;2;2;2;normal;train;normal
+s0036;normal;10;10;10;normal;train;normal
+s0037;normal;0;0;0;normal;train;normal
+s0038;normal;27;27;27;normal;train;normal
+s0039;normal;7;7;7;normal;train;normal
+s0040;normal;19;19;19;normal;train;normal
+s0041;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0042;normal;0;0;0;normal;train;normal
+s0043;normal;7;7;7;normal;train;normal
+s0044;normal;11;11;11;normal;train;normal
+s0045;normal;36;36;36;normal;train;normal
+s0046;normal;35;35;35;Hydrocephalus;train;hydrocephalus
+s0047;normal;5;5;5;normal;train;normal
+s0048;normal;12;12;12;normal;train;normal
+s0049;normal;8;8;8;Hydrocephalus;train;hydrocephalus
+s0050;normal;3;3;3;normal;train;normal
+s0051;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0052;normal;22;22;22;normal;train;normal
+s0053;normal;32;32;32;normal;train;normal
+s0054;normal;4;4;4;normal;train;normal
+s0055;normal;28;28;28;normal;train;normal
+s0056;normal;8;8;8;normal;train;normal
+s0057;normal;14;14;14;normal;train;normal
+s0058;normal;22;22;22;normal;train;normal
+s0059;normal;7;7;7;Hydrocephalus;train;hydrocephalus
+s0060;normal;0;0;0;HIE ;train;hypoxic ischemic encephalopathy
+s0061;normal;24;24;24;normal;train;normal
+s0062;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0063;normal;24;24;24;heterotopia;train;heterotopia
+s0064;normal;2;0;0;Premature, PVL;train;premature + pvl
+s0065;normal;0;0;0;encephalocele;train;encephalocele
+s0066;normal;2;2;2;normal;train;normal
+s0067;normal;1;1;1;normal;train;normal
+s0068;normal;35;35;35;normal;train;normal
+s0069;normal;22;22;22;normal;train;normal
+s0070;normal;14;14;14;Meningitis;train;meningitis
+s0071;normal;20;20;20;normal;train;normal
+s0072;normal;7;7;7;normal;train;normal
+s0073;normal;0;0;0;normal;train;normal
+s0074;normal;4;4;4;normal;train;normal
+s0075;normal;17;16;17;premature;train;premature
+s0076;normal;10;10;10;normal;train;normal
+s0077;normal;15;15;15;Leigh Syndrome;train;leigh syndrome
+s0078;normal;15;15;15;normal;train;normal
+s0079;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0080;normal;35;35;35;normal;train;normal
+s0081;normal;0;0;0;normal;train;normal
+s0082;normal;11;10;11;Premature, PVL, hydrocephalus;train;premature + pvl + hydrocephalus
+s0083;normal;4;4;4;normal;train;normal
+s0084;normal;2;2;2;subdural hygrom;train;subdural hygroma
+s0085;normal;23;23;23;normal;train;normal
+s0086;normal;0;-1;-1;premature, HIE;train;premature + hypoxic ischemic encephalopathy
+s0087;normal;13;13;13;normal;train;normal
+s0088;normal;17;17;17;Infarct;train;infarct
+s0089;normal;18;18;18;normal;train;normal
+s0090;normal;24;24;24;normal;train;normal
+s0091;normal;25;25;25;normal;train;normal
+s0092;normal;26;26;26;normal;train;normal
+s0093;normal;22;22;22;normal;train;normal
+s0094;normal;0;0;0;normal;train;normal
+s0095;normal;0;0;0;normal;train;normal
+s0096;normal;4;4;4;cerebellar calcification;train;cerebellar calcification
+s0097;normal;9;9;9;normal;train;normal
+s0098;normal;5;5;5;normal;train;normal
+s0099;normal;24;24;24;normal;train;normal
+s0100;normal;10;10;10;normal;train;normal
+s0101;normal;23;23;23;normal;train;normal
+s0102;normal;13;13;13;searing injuries;train;searing injuries
+s0103;normal;10;10;10;normal;train;normal
+s0104;normal;7;7;7;normal;train;normal
+s0105;normal;4;4;4;normal;train;normal
+s0106;normal;13;13;13;normal;train;normal
+s0107;normal;20;20;20;normal;train;normal
+s0108;normal;25;25;25;normal;train;normal
+s0109;normal;26;26;26;normal;train;normal
+s0110;normal;11;11;11;normal;train;normal
+s0111;normal;0;0;0;normal;train;normal
+s0112;normal;36;36;36;normal;train;normal
+s0113;normal;34;34;34;normal;train;normal
+s0114;normal;20;20;20;normal;train;normal
+s0115;normal;30;30;30;Corpus callosum agenesis;train;corpus callosum agenesis
+s0116;normal;14;14;14;Hydrocephalus;train;hydrocephalus
+s0117;normal;9;9;9;normal;train;normal
+s0118;normal;3;3;3;normal;train;normal
+s0119;normal;5;5;5;normal;train;normal
+s0120;normal;35;35;35;normal;train;normal
+s0121;normal;10;10;10;normal;train;normal
+s0122;normal;31;31;31;normal;train;normal
+s0123;normal;32;32;32;normal;train;normal
+s0124;normal;28;28;28;Mithocondriopathy;train;mitochondriopathy
+s0125;normal;33;33;33;normal;train;normal
+s0126;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0127;normal;14;14;14;normal;train;normal
+s0128;normal;2;2;2;normal;train;normal
+s0129;normal;21;21;21;normal;train;normal
+s0130;normal;22;22;22;normal;train;normal
+s0131;normal;4;4;4;macrocephaly;train;macrocephaly
+s0132;normal;16;16;16;normal;train;normal
+s0133;normal;16;16;16;normal;train;normal
+s0134;normal;27;27;27;normal;train;normal
+s0135;normal;17;17;17;normal;train;normal
+s0136;normal;22;22;22;normal;train;normal
+s0137;normal;25;25;25;Gliotic foci;train;gliotic foci
+s0138;normal;12;12;12;normal;train;normal
+s0139;normal;9;9;9;normal;train;normal
+s0140;normal;29;29;29;normal;train;normal
+s0141;normal;0;-1;0;premature, hydrocephalus;train;premature + hydrocephalus
+s0142;normal;0;0;0;normal;train;normal
+s0143;normal;9;9;9;Meningitis;train;meningitis
+s0144;normal;31;31;31;normal;train;normal
+s0145;normal;29;29;29;normal;train;normal
+s0146;normal;26;26;26;normal;train;normal
+s0147;delayed;4;4;0;cerebral atrophy;train;cerebral atrophy
+s0148;normal;6;6;6;PVL;train;pvl
+s0149;normal;6;6;6;Meningitis;train;meningitis
+s0150;normal;35;35;35;normal;train;normal
+s0151;normal;25;25;25;normal;train;normal
+s0152;normal;14;14;14;normal;train;normal
+s0153;normal;1;1;1;Congenital CMV infection;train;congenital cmv
+s0154;normal;0;0;0;normal;train;normal
+s0155;normal;12;12;12;cerebral atrophy;train;cerebral atrophy
+s0156;normal;36;36;36;Arachnoidal cyst;train;arachnoidal cyst
+s0157;normal;14;14;14;normal;train;normal
+s0158;normal;30;30;30;normal;train;normal
+s0159;normal;34;34;34;normal;train;normal
+s0160;delayed;4;4;1;Intracerebral hemorrhage;train;intracerebral hemorrhage
+s0161;normal;16;16;16;normal;train;normal
+s0162;normal;0;0;0;Intracerebral hemorrhage;train;intracerebral hemorrhage
+s0163;normal;4;4;4;normal;train;normal
+s0164;normal;6;6;6;HIE;train;hypoxic ischemic encephalopathy
+s0165;normal;1;1;1;normal;train;normal
+s0166;normal;0;-1;-1;premature;train;premature
+s0167;normal;29;29;29;normal;train;normal
+s0168;normal;0;0;0;Infarct;train;infarct
+s0169;normal;3;3;3;normal;train;normal
+s0170;normal;24;24;24;normal;train;normal
+s0171;normal;25;25;25;Hydrocephalus;train;hydrocephalus
+s0172;normal;6;6;6;normal;train;normal
+s0173;normal;3;3;3;normal;train;normal
+s0174;normal;30;30;30;normal;train;normal
+s0175;normal;0;0;0;Meningitis;train;meningitis
+s0176;normal;5;5;5;cerebral/cerebellar atrophy;train;cerebral + cerebellar atrophy
+s0177;normal;0;0;0;normal;train;normal
+s0178;normal;0;0;0;brain oedem;train;edema
+s0179;normal;32;32;32;normal;train;normal
+s0180;normal;1;1;1;subdurale hemorrhagy;train;subdural hemorrhage
+s0181;normal;21;21;21;normal;train;normal
+s0182;normal;16;16;16;normal;train;normal
+s0183;normal;5;5;5;normal;train;normal
+s0184;normal;6;6;6;normal;train;normal
+s0185;normal;21;21;21;cerebral atrophy;train;cerebral atrophy
+s0186;normal;0;0;0;brain oedem;train;edema
+s0187;normal;30;30;30;normal;train;normal
+s0188;normal;18;18;18;Hydrocephalus;train;hydrocephalus
+s0189;normal;5;5;5;normal;train;normal
+s0190;normal;0;0;0;normal;train;normal
+s0191;normal;19;19;19;normal;train;normal
+s0192;normal;13;13;13;normal;train;normal
+s0193;normal;0;0;0;brain oedem;train;edema
+s0194;normal;21;21;21;normal;train;normal
+s0195;normal;3;3;3;normal;train;normal
+s0196;normal;3;3;3;heterotopia;train;heterotopia
+s0197;normal;0;-1;0;premature;train;premature
+s0198;normal;4;4;4;normal;train;normal
+s0199;normal;30;30;30;brain oedem;train;edema
+s0200;normal;31;31;31;normal;train;normal
+s0201;normal;0;0;0;normal;train;normal
+s0202;normal;12;12;12;normal;train;normal
+s0203;normal;15;15;15;normal;train;normal
+s0204;normal;19;19;19;normal;train;normal
+s0205;normal;0;0;0;normal;train;normal
+s0206;normal;10;10;10;normal;train;normal
+s0207;normal;0;0;0;normal;train;normal
+s0208;normal;15;15;15;Plagiocephaly;train;plagiocephaly
+s0209;normal;11;11;11;normal;train;normal
+s0210;normal;26;26;26;normal;train;normal
+s0211;normal;2;0;0;premature;train;premature
+s0212;normal;24;24;24;normal;train;normal
+s0213;normal;11;11;11;cerebral atrophy;train;cerebral atrophy
+s0214;normal;0;0;0;craniosynostosis;train;craniosynostosis
+s0215;normal;4;4;4;normal;train;normal
+s0216;normal;25;25;25;normal;train;normal
+s0217;normal;4;4;4;normal;train;normal
+s0218;normal;19;19;19;normal;train;normal
+s0219;normal;1;1;1;Hydrocephalus;train;hydrocephalus
+s0220;normal;13;13;13;encephalomalasy;train;encephalomalacia
+s0221;normal;4;4;4;normal;train;normal
+s0222;normal;23;23;23;normal;train;normal
+s0223;normal;34;34;34;normal;train;normal
+s0224;normal;1;1;1;normal;train;normal
+s0225;normal;3;3;3;normal;train;normal
+s0226;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0227;normal;13;13;13;normal;train;normal
+s0228;normal;27;27;27;Arachnoidal cyst;train;arachnoidal cyst
+s0229;normal;25;25;25;normal;train;normal
+s0230;normal;7;7;7;Macrocephaly;train;macrocephaly
+s0231;normal;0;0;0;normal;train;normal
+s0232;normal;13;13;13;normal;train;normal
+s0233;normal;7;7;7;normal;train;normal
+s0234;normal;28;28;28;normal;train;normal
+s0235;normal;27;27;27;normal;train;normal
+s0236;normal;28;28;28;normal;train;normal
+s0237;normal;8;8;8;normal;train;normal
+s0238;normal;4;4;4;normal;train;normal
+s0239;normal;30;30;30;normal;train;normal
+s0240;normal;0;0;0;Infarct;train;infarct
+s0241;normal;12;12;12;normal;train;normal
+s0242;normal;21;21;21;normal;train;normal
+s0243;normal;5;5;5;Hydrocephalus;train;hydrocephalus
+s0244;normal;18;18;18;normal;train;normal
+s0245;normal;21;21;21;normal;train;normal
+s0246;normal;4;4;4;normal;train;normal
+s0247;normal;33;33;33;normal;train;normal
+s0248;normal;31;31;31;normal;train;normal
+s0249;normal;11;11;11;normal;train;normal
+s0250;normal;32;32;32;normal;train;normal
+s0251;normal;3;3;3;normal;train;normal
+s0252;normal;13;13;13;Brachycephaly;train;brachycephaly
+s0253;normal;23;23;23;normal;train;normal
+s0254;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0255;normal;13;13;13;Septooptic dysplasy;train;septooptic dysplasia
+s0256;normal;17;17;17;normal;train;normal
+s0257;normal;19;19;19;normal;train;normal
+s0258;normal;18;18;18;normal;train;normal
+s0259;normal;6;6;6;Meningitis;train;meningitis
+s0260;normal;25;25;25;normal;train;normal
+s0261;normal;7;7;7;Hydrocephalus;train;hydrocephalus
+s0262;normal;24;24;24;normal;train;normal
+s0263;normal;16;16;16;normal;train;normal
+s0264;normal;35;35;35;normal;train;normal
+s0265;normal;26;26;26;normal;train;normal
+s0266;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0267;normal;17;17;17;normal;train;normal
+s0268;normal;7;7;7;normal;train;normal
+s0269;normal;14;14;14;normal;train;normal
+s0270;normal;35;35;35;normal;train;normal
+s0271;normal;14;14;14;Motion artefact;train;motion artifact
+s0272;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0273;normal;7;7;7;normal;train;normal
+s0274;normal;27;27;27;normal;train;normal
+s0275;normal;0;0;0;normal;train;normal
+s0276;normal;16;16;16;normal;train;normal
+s0277;normal;32;32;32;normal;train;normal
+s0278;normal;18;18;18;normal;train;normal
+s0279;normal;13;13;13;normal;train;normal
+s0280;normal;34;34;34;normal;train;normal
+s0281;normal;0;0;0;Infarct;train;infarct
+s0282;normal;0;0;0;normal;train;normal
+s0283;normal;28;28;28;normal;train;normal
+s0284;normal;6;6;6;normal;train;normal
+s0285;normal;5;5;5;normal;train;normal
+s0286;normal;18;18;18;normal;train;normal
+s0287;normal;0;0;0;normal;train;normal
+s0288;normal;8;8;8;Hydrocephalus;train;hydrocephalus
+s0289;normal;21;21;21;Meningitis;train;meningitis
+s0290;normal;5;5;5;subararachnoidal hemorrhage;train;subarachnoid hemorrhage
+s0291;normal;26;26;26;normal;train;normal
+s0292;normal;2;0;0;premature;train;premature
+s0293;normal;15;15;15;normal;train;normal
+s0294;normal;22;22;22;normal;train;normal
+s0295;normal;36;36;36;normal;train;normal
+s0296;normal;15;15;15;normal;train;normal
+s0297;normal;14;14;14;normal;train;normal
+s0298;normal;3;3;3;normal;train;normal
+s0299;normal;1;1;1;normal;train;normal
+s0300;normal;35;35;35;normal;train;normal
+s0301;normal;22;22;22;normal;train;normal
+s0302;normal;5;5;5;normal;train;normal
+s0303;normal;26;26;26;normal;train;normal
+s0304;normal;20;20;20;normal;train;normal
+s0305;normal;31;31;31;normal;train;normal
+s0306;normal;16;16;16;normal;train;normal
+s0307;normal;11;11;11;Hydrocephalus;train;hydrocephalus
+s0308;normal;1;1;1;Hydrocephalus;train;hydrocephalus
+s0309;normal;14;14;14;normal;train;normal
+s0310;normal;3;3;3;Meningitis;train;meningitis
+s0311;normal;25;25;25;heterotopia;train;heterotopia
+s0312;normal;27;27;27;normal;train;normal
+s0313;normal;1;-1;0;premature, hydrocephalus;train;premature + hydrocephalus
+s0314;normal;14;14;14;normal;train;normal
+s0315;normal;4;4;4;normal;train;normal
+s0316;normal;9;9;9;normal;train;normal
+s0317;normal;5;5;5;normal;train;normal
+s0318;normal;36;36;36;normal;train;normal
+s0319;normal;6;4;4;premature;train;premature
+s0320;normal;14;14;14;normal;train;normal
+s0321;normal;34;34;34;normal;train;normal
+s0322;normal;3;3;3;normal;train;normal
+s0323;normal;12;12;12;normal;train;normal
+s0324;normal;7;7;7;normal;train;normal
+s0325;normal;8;8;8;normal;train;normal
+s0326;normal;0;0;0;Infarct;train;infarct
+s0327;normal;19;19;19;normal;train;normal
+s0328;normal;14;14;14;normal;train;normal
+s0329;normal;17;17;17;normal;train;normal
+s0330;normal;30;30;30;normal;train;normal
+s0331;normal;20;20;20;normal;train;normal
+s0332;normal;18;18;18;normal;train;normal
+s0333;normal;4;4;4;normal;train;normal
+s0334;normal;34;34;34;normal;train;normal
+s0335;normal;3;3;3;normal;train;normal
+s0336;normal;2;2;2;normal;train;normal
+s0337;normal;36;36;36;normal;train;normal
+s0338;normal;5;5;5;normal;train;normal
+s0339;normal;4;4;4;normal;train;normal
+s0340;normal;30;30;30;normal;train;normal
+s0341;delayed;9;8;8;Premature, Infarct;train;premature + infarct
+s0342;normal;0;0;0;Intracerebral hemorrhage;train;intracerebral hemorrhage
+s0343;normal;30;30;30;normal;train;normal
+s0344;normal;0;0;0;normal;train;normal
+s0345;normal;0;0;0;Meningocele;train;meningocele
+s0346;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0347;normal;2;2;2;normal;train;normal
+s0348;normal;30;30;30;normal;train;normal
+s0349;normal;8;8;8;normal;train;normal
+s0350;normal;8;8;8;Mithocondriopathy;train;mitochondriopathy
+s0351;normal;6;6;6;normal;train;normal
+s0352;normal;35;35;35;normal;train;normal
+s0353;normal;28;28;28;normal;train;normal
+s0354;normal;5;5;5;normal;train;normal
+s0355;normal;8;5;5;premature, infarct;train;premature + infarct
+s0356;normal;10;10;10;normal;train;normal
+s0357;normal;20;20;20;normal;train;normal
+s0358;normal;34;34;34;normal;train;normal
+s0359;normal;35;35;35;normal;train;normal
+s0360;normal;35;35;35;heterotopia;train;heterotopia
+s0361;normal;18;18;18;normal;train;normal
+s0362;normal;36;36;36;normal;train;normal
+s0363;normal;9;8;8;premature, hydrocephalus;train;premature + hydrocephalus
+s0364;normal;5;5;5;Arnold Chiari Malformation;train;arnold-chiari malformation
+s0365;normal;31;31;31;normal;train;normal
+s0366;normal;4;4;4;normal;train;normal
+s0367;normal;33;33;33;normal;train;normal
+s0368;normal;2;0;0;premature, intraventricular hemorrhage ;train;premature + intraventricular hemorrhage
+s0369;normal;35;35;35;normal;train;normal
+s0370;normal;24;24;24;Corpus callosum agenesis;train;corpus callosum agenesis
+s0371;normal;8;8;8;normal;train;normal
+s0372;normal;32;32;32;normal;train;normal
+s0373;normal;34;34;34;normal;train;normal
+s0374;normal;0;0;0;normal;train;normal
+s0375;normal;0;0;0;brain oedem;train;edema
+s0376;normal;3;3;3;normal;train;normal
+s0377;normal;27;27;27;normal;train;normal
+s0378;normal;0;0;0;premature, HIE;train;premature + hypoxic ischemic encephalopathy
+s0379;normal;19;19;19;normal;train;normal
+s0380;normal;17;17;17;normal;train;normal
+s0381;normal;32;32;32;normal;train;normal
+s0382;normal;25;25;25;normal;train;normal
+s0383;normal;0;0;0;normal;train;normal
+s0384;normal;34;34;34;normal;train;normal
+s0385;normal;17;17;17;normal;train;normal
+s0386;normal;25;25;25;normal;train;normal
+s0387;normal;19;19;19;normal;train;normal
+s0388;normal;10;10;10;normal;train;normal
+s0389;normal;36;36;36;normal;train;normal
+s0390;normal;2;2;2;normal;train;normal
+s0391;normal;0;0;0;subararachnoidal hemorrhage;train;subarachnoid hemorrhage
+s0392;normal;25;25;25;Hydrocephalus;train;hydrocephalus
+s0393;normal;33;33;33;Gliotic foci;train;gliotic foci
+s0394;normal;5;5;5;normal;train;normal
+s0395;normal;21;21;21;normal;train;normal
+s0396;normal;5;5;5;normal;train;normal
+s0397;normal;3;3;3;normal;train;normal
+s0398;normal;34;34;34;normal;train;normal
+s0399;normal;29;29;29;normal;train;normal
+s0400;normal;31;31;31;normal;train;normal
+s0401;normal;28;28;28;normal;train;normal
+s0402;normal;5;5;5;cerebral atrophy;train;cerebral atrophy
+s0403;normal;24;24;24;normal;train;normal
+s0404;normal;30;30;30;normal;train;normal
+s0405;normal;3;3;3;normal;train;normal
+s0406;normal;15;15;15;normal;train;normal
+s0407;normal;9;9;9;Motion artefact;train;motion artifact
+s0408;normal;3;3;3;normal;train;normal
+s0409;normal;15;15;15;normal;train;normal
+s0410;normal;27;27;27;normal;train;normal
+s0411;normal;28;28;28;normal;train;normal
+s0412;delayed;14;14;12;cerebral atrophy;train;cerebral atrophy
+s0413;normal;23;23;23;normal;train;normal
+s0414;normal;5;5;5;normal;train;normal
+s0415;normal;16;16;16;normal;train;normal
+s0416;normal;5;5;5;normal;train;normal
+s0417;normal;31;31;31;normal;train;normal
+s0418;normal;28;28;28;normal;train;normal
+s0419;normal;15;15;15;normal;train;normal
+s0420;normal;35;35;35;normal;train;normal
+s0421;normal;24;24;24;normal;train;normal
+s0422;normal;0;-1;0;premature, HIE;train;premature + hypoxic ischemic encephalopathy
+s0423;normal;10;10;10;normal;train;normal
+s0424;normal;33;33;33;normal;train;normal
+s0425;normal;36;36;36;normal;train;normal
+s0426;normal;8;8;8;normal;train;normal
+s0427;normal;18;18;18;normal;train;normal
+s0428;normal;10;10;10;normal;train;normal
+s0429;normal;14;14;14;normal;train;normal
+s0430;normal;7;7;7;normal;train;normal
+s0431;normal;36;36;36;normal;train;normal
+s0432;normal;25;25;25;normal;train;normal
+s0433;normal;25;25;25;normal;train;normal
+s0434;normal;17;17;17;Hydrocephalus;train;hydrocephalus
+s0435;normal;3;3;3;normal;train;normal
+s0436;normal;25;25;25;normal;train;normal
+s0437;normal;22;22;22;cerebral atrophy;train;cerebral atrophy
+s0438;normal;20;20;20;normal;train;normal
+s0439;normal;0;0;0;GMB;train;glioblastoma
+s0440;normal;2;2;2;normal;train;normal
+s0441;normal;0;0;0;normal;train;normal
+s0442;normal;16;16;16;normal;train;normal
+s0443;normal;3;3;3;normal;train;normal
+s0444;normal;17;17;17;subdural hygrom;train;subdural hygroma
+s0445;normal;30;30;30;normal;train;normal
+s0446;normal;9;9;9;normal;train;normal
+s0447;normal;0;0;0;normal;train;normal
+s0448;normal;5;5;5;postoperative;train;postoperative
+s0449;normal;17;17;17;normal;train;normal
+s0450;normal;27;27;27;normal;train;normal
+s0451;normal;33;33;33;normal;train;normal
+s0452;normal;3;3;3;normal;train;normal
+s0453;normal;20;20;20;normal;train;normal
+s0454;normal;6;6;6;normal;train;normal
+s0455;normal;5;5;5;normal;train;normal
+s0456;normal;29;29;29;normal;train;normal
+s0457;normal;5;5;5;normal;train;normal
+s0458;normal;0;-1;0;normal;train;normal
+s0459;normal;2;2;2;normal;train;normal
+s0460;normal;24;24;24;normal;train;normal
+s0461;normal;0;0;0;normal;train;normal
+s0462;normal;12;12;12;Hydrocephalus;train;hydrocephalus
+s0463;normal;0;0;0;HIE ;train;hypoxic ischemic encephalopathy
+s0464;normal;23;23;23;normal;train;normal
+s0465;normal;6;6;6;normal;train;normal
+s0466;normal;23;23;23;normal;train;normal
+s0467;normal;0;0;0;Gliotic foci;train;gliotic foci
+s0468;normal;0;0;0;normal;train;normal
+s0469;normal;2;2;2;normal;train;normal
+s0470;normal;17;17;17;normal;train;normal
+s0471;normal;30;30;30;normal;train;normal
+s0472;normal;0;0;0;normal;train;normal
+s0473;normal;13;13;13;normal;train;normal
+s0474;normal;12;12;12;Hydrocephalus;train;hydrocephalus
+s0475;normal;2;2;2;normal;train;normal
+s0476;normal;0;0;0;normal;train;normal
+s0477;normal;20;20;20;normal;train;normal
+s0478;normal;3;3;3;normal;train;normal
+s0479;normal;11;11;11;normal;train;normal
+s0480;normal;19;19;19;normal;train;normal
+s0481;normal;18;18;18;normal;train;normal
+s0482;normal;10;10;10;normal;train;normal
+s0483;normal;31;31;31;normal;train;normal
+s0484;normal;20;20;20;normal;train;normal
+s0485;normal;20;20;20;normal;train;normal
+s0486;normal;13;13;13;normal;train;normal
+s0487;normal;13;13;13;normal;train;normal
+s0488;normal;9;9;9;normal;train;normal
+s0489;normal;31;31;31;normal;train;normal
+s0490;normal;0;0;0;normal;train;normal
+s0491;normal;28;28;28;normal;train;normal
+s0492;normal;0;0;0;normal;train;normal
+s0493;normal;2;2;2;normal;train;normal
+s0494;normal;22;22;22;normal;train;normal
+s0495;normal;21;21;21;normal;train;normal
+s0496;normal;19;19;19;normal;train;normal
+s0497;normal;3;3;3;normal;train;normal
+s0498;normal;0;0;0;subdurale hemorrhagy;train;subdural hemorrhage
+s0499;normal;28;28;28;normal;train;normal
+s0500;normal;3;3;3;Macrocephaly;train;macrocephaly
+s0501;normal;30;30;30;normal;train;normal
+s0502;normal;13;13;13;normal;train;normal
+s0503;normal;28;28;28;normal;train;normal
+s0504;normal;0;0;0;normal;train;normal
+s0505;normal;2;2;2;normal;train;normal
+s0506;normal;28;28;28;normal;train;normal
+s0507;normal;21;21;21;normal;train;normal
+s0508;normal;0;0;0;normal;train;normal
+s0509;normal;3;3;3;normal;train;normal
+s0510;normal;10;10;10;normal;train;normal
+s0511;normal;22;22;22;normal;train;normal
+s0512;normal;13;13;13;normal;train;normal
+s0513;normal;1;1;1;normal;train;normal
+s0514;normal;2;2;2;normal;train;normal
+s0515;normal;8;8;8;normal;train;normal
+s0516;normal;0;0;0;Infarct;train;infarct
+s0517;normal;30;30;30;normal;train;normal
+s0518;normal;35;35;35;normal;train;normal
+s0519;normal;4;4;4;Hydrocephalus;train;hydrocephalus
+s0520;normal;23;23;23;Arnold Chiari Malformation;train;arnold-chiari malformation
+s0521;normal;28;28;28;postoperative;train;postoperative
+s0522;normal;0;0;0;Infarct;train;infarct
+s0523;normal;33;33;33;normal;train;normal
+s0524;normal;24;24;24;normal;train;normal
+s0525;normal;31;31;31;normal;train;normal
+s0526;normal;30;30;30;normal;train;normal
+s0527;normal;1;1;1;normal;train;normal
+s0528;normal;16;16;16;normal;train;normal
+s0529;normal;0;0;0;normal;train;normal
+s0530;normal;22;22;22;normal;train;normal
+s0531;normal;23;23;23;normal;train;normal
+s0532;normal;3;3;3;normal;train;normal
+s0533;normal;19;19;19;normal;train;normal
+s0534;normal;0;0;0;normal;train;normal
+s0535;normal;27;27;27;normal;train;normal
+s0536;normal;0;0;0;Infarct;train;infarct
+s0537;normal;23;23;23;normal;train;normal
+s0538;normal;25;25;25;normal;train;normal
+s0539;normal;5;5;5;normal;train;normal
+s0540;normal;3;3;3;normal;train;normal
+s0541;normal;33;33;33;normal;train;normal
+s0542;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0543;normal;2;2;2;normal;train;normal
+s0544;normal;0;0;0;Infarct;train;infarct
+s0545;normal;27;27;27;normal;train;normal
+s0546;normal;36;36;36;normal;train;normal
+s0547;normal;2;2;2;normal;train;normal
+s0548;normal;9;9;9;normal;train;normal
+s0549;normal;0;0;0;normal;train;normal
+s0550;normal;0;0;0;normal;train;normal
+s0551;normal;21;21;21;Arachnoidal cyst;train;arachnoidal cyst
+s0552;normal;36;36;36;normal;train;normal
+s0553;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0554;normal;0;0;0;normal;train;normal
+s0555;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0556;normal;3;3;3;normal;train;normal
+s0557;normal;5;5;5;normal;train;normal
+s0558;normal;4;4;4;neuroectodermal tumor;train;neuroectodermal tumor
+s0559;normal;0;0;0;normal;train;normal
+s0560;normal;13;13;13;normal;train;normal
+s0561;normal;28;28;28;normal;train;normal
+s0562;normal;5;5;5;cerebral atrophy, hydrocephalus;train;cerebral atrophy + hydrocephalus
+s0563;normal;5;5;5;subdurale hemorrhagy;train;subdural hemorrhage
+s0564;normal;8;8;8;normal;train;normal
+s0565;normal;8;8;8;normal;train;normal
+s0566;normal;26;26;26;normal;train;normal
+s0567;normal;22;22;22;normal;train;normal
+s0568;normal;7;7;7;normal;train;normal
+s0569;normal;35;35;35;normal;train;normal
+s0570;normal;23;23;23;normal;train;normal
+s0571;normal;12;12;12;normal;train;normal
+s0572;normal;11;8;8;premature;train;premature
+s0573;normal;1;1;1;normal;train;normal
+s0574;normal;8;8;8;normal;train;normal
+s0575;normal;8;8;8;normal;train;normal
+s0576;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0577;normal;0;-1;0;premature, HIE;train;premature + hypoxic ischemic encephalopathy
+s0578;normal;5;5;5;macrocephaly;train;macrocephaly
+s0579;normal;5;5;5;normal;train;normal
+s0580;normal;18;18;18;normal;train;normal
+s0581;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0582;normal;0;0;0;normal;train;normal
+s0583;normal;0;0;0;normal;train;normal
+s0584;normal;6;6;6;normal;train;normal
+s0585;normal;35;35;35;normal;train;normal
+s0586;normal;18;18;18;Intracerebral hemorrhage;train;intracerebral hemorrhage
+s0587;normal;24;24;24;normal;train;normal
+s0588;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0589;normal;18;18;18;Normal;train;normal
+s0590;normal;0;0;0;normal;train;normal
+s0591;normal;14;14;14;normal;train;normal
+s0592;normal;28;28;28;normal;train;normal
+s0593;normal;6;6;6;normal;train;normal
+s0594;normal;35;35;35;Intracerebral hemorrhage;train;intracerebral hemorrhage
+s0595;normal;29;29;29;normal;train;normal
+s0596;normal;0;0;0;normal;train;normal
+s0597;normal;20;20;20;normal;train;normal
+s0598;normal;15;15;15;normal;train;normal
+s0599;normal;32;32;32;normal;train;normal
+s0600;normal;11;11;11;normal;train;normal
+s0601;normal;15;15;15;normal;train;normal
+s0602;normal;34;34;34;normal;train;normal
+s0603;normal;8;8;8;normal;train;normal
+s0604;normal;9;9;9;normal;train;normal
+s0605;normal;4;4;4;normal;train;normal
+s0606;normal;31;31;31;normal;train;normal
+s0607;normal;18;18;18;normal;train;normal
+s0608;normal;32;32;32;normal;train;normal
+s0609;normal;17;17;17;normal;train;normal
+s0610;normal;34;34;34;normal;train;normal
+s0611;normal;15;15;15;normal;train;normal
+s0612;normal;0;0;0;normal;train;normal
+s0613;normal;29;29;29;normal;train;normal
+s0614;normal;5;5;5;Hydrocephalus;train;hydrocephalus
+s0615;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0616;normal;30;30;30;normal;train;normal
+s0617;normal;17;14;14;Premature, PVL, Hydrocephalus;train;premature + pvl + hydrocephalus
+s0618;normal;0;0;0;Infarct;train;infarct
+s0619;normal;36;36;36;normal;train;normal
+s0620;normal;19;19;19;VP shunt Hydrocephalus;train;hydrocephalus
+s0621;normal;0;0;0;normal;train;normal
+s0622;normal;30;30;30;normal;train;normal
+s0623;normal;25;25;25;normal;train;normal
+s0624;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0625;normal;13;13;13;normal;train;normal
+s0626;normal;0;0;0;normal;train;normal
+s0627;normal;2;2;2;normal;train;normal
+s0628;normal;36;36;36;normal;train;normal
+s0629;normal;22;22;22;normal;train;normal
+s0630;normal;5;5;5;normal;train;normal
+s0631;normal;18;18;18;normal;train;normal
+s0632;normal;7;7;7;normal;train;normal
+s0633;normal;16;16;16;normal;train;normal
+s0634;normal;4;4;4;normal;train;normal
+s0635;normal;7;7;7;Hydrocephalus;train;hydrocephalus
+s0636;normal;2;2;2;Corpus callosum agenesis;train;corpus callosum agenesis
+s0637;normal;36;36;36;normal;train;normal
+s0638;normal;27;27;27;normal;train;normal
+s0639;normal;26;26;26;normal;train;normal
+s0640;normal;3;3;3;Dandy-Walker continuum;train;dandy-walker continuum
+s0641;normal;34;34;34;normal;train;normal
+s0642;normal;8;8;8;normal;train;normal
+s0643;normal;0;0;0;normal;train;normal
+s0644;normal;27;27;27;normal;train;normal
+s0645;normal;0;0;0;Arnold Chiari Malformation;train;arnold-chiari malformation
+s0646;normal;6;6;6;subdurale hemorrhagy;train;subdural hemorrhage
+s0647;normal;12;12;12;normal;train;normal
+s0648;normal;20;20;20;macrocephaly;train;macrocephaly
+s0649;normal;3;3;3;normal;train;normal
+s0650;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0651;normal;0;0;0;HIE, cerebral oedeme;train;hypoxic ischemic encephalopathy + edema
+s0652;normal;0;0;0;Hydrocephalus;train;hydrocephalus
+s0653;normal;0;0;0;normal;train;normal
+s0654;normal;1;1;1;normal;train;normal
+s0655;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0656;normal;30;30;30;normal;train;normal
+s0657;normal;0;0;0;encephalopathy (biliribun);train;encephalopathy (biliribun)
+s0658;normal;24;24;24;normal;train;normal
+s0659;normal;3;0;0;premature, hydrocephalus;train;premature + hydrocephalus
+s0660;normal;5;5;5;normal;train;normal
+s0661;normal;36;36;36;normal;train;normal
+s0662;normal;14;14;14;Plagiocephaly;train;plagiocephaly
+s0663;normal;30;30;30;normal;train;normal
+s0664;normal;29;29;29;normal;train;normal
+s0665;normal;5;5;5;normal;train;normal
+s0666;normal;23;23;23;normal;train;normal
+s0667;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0668;normal;9;9;9;normal;train;normal
+s0669;normal;16;16;16;Polyneuropathy;train;polyneuropathy
+s0670;normal;0;0;0;HIE;train;hypoxic ischemic encephalopathy
+s0671;normal;36;36;36;normal;train;normal
+s0672;normal;17;17;17;normal;train;normal
+s0673;normal;32;32;32;normal;train;normal
+s0674;normal;12;12;12;Hydrocephalus;train;hydrocephalus
+s0675;normal;0;0;0;normal;train;normal
+s0676;normal;12;12;12;normal;train;normal
+s0677;normal;24;24;24;Hydrocephalus;train;hydrocephalus
+s0678;normal;0;0;0;normal;train;normal
+s0679;normal;30;30;30;normal;train;normal
+s0680;normal;16;16;16;normal;train;normal
+s0681;normal;18;18;18;normal;train;normal
+s0682;normal;8;8;8;cerebral atrophy;train;cerebral atrophy
+s0683;normal;8;8;8;cerebral atrophy;train;cerebral atrophy
+s0684;normal;5;5;5;normal;train;normal
+s0685;normal;2;2;2;normal;train;normal
+s0686;normal;13;13;13;normal;train;normal
+s0687;normal;0;0;0;normal;train;normal
+s0688;normal;19;19;19;Hydrocephalus;train;hydrocephalus
+s0689;normal;0;0;0;normal;train;normal
+s0690;normal;19;19;19;normal;train;normal
+s0691;normal;26;26;26;normal;train;normal
+s0692;normal;20;20;20;normal;train;normal
+s0693;normal;14;14;14;normal;train;normal
+s0694;normal;0;0;0;infarct;train;infarct
+s0695;normal;27;27;27;normal;train;normal
+s0696;normal;27;27;27;normal;train;normal
+s0697;normal;3;3;3;normal;train;normal
+s0698;normal;2;2;2;normal;train;normal
+s0699;normal;8;8;8;normal;train;normal
+s0700;normal;0;0;0;Infarct;train;infarct
+s0701;normal;25;25;25;normal;train;normal
+s0702;normal;25;25;25;normal;train;normal
+s0703;normal;26;26;26;normal;train;normal
+s0704;normal;0;0;0;normal;train;normal
+s0705;normal;1;1;1;normal;train;normal
+s0706;normal;5;5;5;normal;train;normal
+s0707;normal;12;12;12;normal;train;normal
+s0708;normal;0;0;0;normal;train;normal
+s0709;normal;18;18;18;normal;train;normal
+s0710;normal;0;0;0;normal;train;normal
+s0711;normal;24;24;24;NF1;test;neurofibromatosis type 1
+s0712;normal;23;23;23;PVL;test;pvl
+s0713;normal;4;4;4;normal;test;normal
+s0714;normal;0;0;0;HIE, cerebral oedeme;test;hypoxic ischemic encephalopathy + edema
+s0715;normal;6;6;6;normal;test;normal
+s0716;normal;0;0;0;Congenital CMV infection;test;congenital cmv
+s0717;normal;16;16;16;cranial fascitis;test;cranial fascitis
+s0718;normal;11;11;11;normal;test;normal
+s0719;normal;29;29;29;Hydrocephalus;test;hydrocephalus
+s0720;normal;23;23;23;normal;test;normal
+s0721;normal;15;15;15;Gliotic foci;test;gliotic foci
+s0722;normal;32;32;32;normal;test;normal
+s0723;normal;0;0;0;Intracerebral hemorrhage;test;intracerebral hemorrhage
+s0724;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0725;normal;15;15;15;subdurale hemorrhagy;test;subdural hemorrhage
+s0726;normal;9;9;9;subdurale hemorrhagy;test;subdural hemorrhage
+s0727;normal;8;8;8;Meningitis;test;meningitis
+s0728;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0729;normal;1;0;0;Corpus callosum agenesis;test;corpus callosum agenesis
+s0730;normal;3;3;3;Infarct;test;infarct
+s0731;normal;19;19;19;Meningitis;test;meningitis
+s0732;normal;1;0;0;premature, HIE;test;premature + hypoxic ischemic encephalopathy
+s0733;normal;17;17;17;normal;test;normal
+s0734;normal;2;2;2;Meningitis;test;meningitis
+s0735;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0736;normal;2;2;2;HIE;test;hypoxic ischemic encephalopathy
+s0737;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0738;normal;32;32;32;Ependymom;test;ependymoma
+s0739;normal;1;1;1;HIE;test;hypoxic ischemic encephalopathy
+s0740;normal;0;0;0;Infarct;test;infarct
+s0741;normal;20;20;20;Hydrocephalus;test;hydrocephalus
+s0742;normal;31;31;31;Gliotic foci;test;gliotic foci
+s0743;normal;10;10;10;polymicroglia;test;polymicrogyria
+s0744;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0745;normal;0;0;0;normal;test;normal
+s0746;normal;0;0;0;subdurale hemorrhagy;test;subdural hemorrhage
+s0747;normal;25;25;25;polymicroglia;test;polymicrogyria
+s0748;normal;26;26;26;Tumor;test;tumor
+s0749;normal;10;10;10;Hydrocephalus;test;hydrocephalus
+s0750;normal;19;19;19;Pons Gliom;test;pons glioma
+s0751;normal;0;-1;-1;premature, Polymicrogyria;test;premature + polymicrogyria
+s0752;normal;0;0;0;Infarct;test;infarct
+s0753;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0754;normal;12;12;12;polymicroglia;test;polymicrogyria
+s0755;normal;0;0;0;Infarct;test;infarct
+s0756;normal;32;32;32;pylocytic astrocytom;test;pilocytic astrocytoma
+s0757;normal;0;-1;-1;premature, HIE;test;premature + hypoxic ischemic encephalopathy
+s0758;normal;2;2;2;normal;test;normal
+s0759;normal;0;0;0;normal;test;normal
+s0760;normal;5;5;5;Meningitis;test;meningitis
+s0761;normal;0;0;0;Infarct;test;infarct
+s0762;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0763;normal;0;0;0;melanin deposition;test;melanin deposition
+s0764;normal;14;14;14;Meningitis;test;meningitis
+s0765;normal;16;16;16;encephalomalasy;test;encephalomalacia
+s0766;normal;13;13;13;intraventricular hemorrhage ;test;intraventricular hemorrhage
+s0767;normal;4;4;4;Meningitis;test;meningitis
+s0768;normal;0;0;0;normal;test;normal
+s0769;normal;27;27;27;normal;test;normal
+s0770;normal;30;30;30;normal;test;normal
+s0771;normal;0;0;0;Congenital CMV;test;congenital cmv
+s0772;normal;25;25;25;normal;test;normal
+s0773;normal;30;30;30;encephalomalasy;test;encephalomalacia
+s0774;normal;22;22;22;normal;test;normal
+s0775;normal;7;7;7;Infarct;test;infarct
+s0776;normal;8;8;8;normal;test;normal
+s0777;normal;17;17;17;normal;test;normal
+s0778;normal;0;0;0;GMB;test;glioblastoma
+s0779;normal;12;12;12;normal;test;normal
+s0780;normal;13;13;13;normal;test;normal
+s0781;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0782;normal;20;20;20;DNET;test;dnet
+s0783;normal;22;22;22;Hydrocephalus;test;hydrocephalus
+s0784;normal;2;2;2;polymicroglia;test;polymicrogyria
+s0785;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0786;normal;35;35;35;NF 1;test;neurofibromatosis type 1
+s0787;normal;16;16;16;normal;test;normal
+s0788;normal;33;33;33;normal;test;normal
+s0789;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0790;normal;21;21;21;Gliotic foci;test;gliotic foci
+s0791;normal;28;28;28;DNET;test;dnet
+s0792;normal;0;0;0;Infarct;test;infarct
+s0793;normal;12;11;12;premature, intraventricular hemorrhage ;test;premature + intraventricular hemorrhage
+s0794;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0795;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0796;normal;29;29;29;normal;test;normal
+s0797;normal;16;16;16;Meningitis;test;meningitis
+s0798;normal;7;7;7;Hydrocephalus;test;hydrocephalus
+s0799;normal;22;22;22;normal;test;normal
+s0800;normal;3;3;3;Infarct;test;infarct
+s0801;normal;30;30;30;Gliotic foci;test;gliotic foci
+s0802;normal;2;2;2;Meningitis;test;meningitis
+s0803;normal;27;27;27;focal cortical dysplasia;test;focal cortical dysplasia
+s0804;normal;35;35;35;Hydrocephalus;test;hydrocephalus
+s0805;normal;27;27;27;Crouzon syndrome;test;crouzon syndrome
+s0806;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0807;normal;10;10;10;heterotopia;test;heterotopia
+s0808;normal;26;25;26;premature;test;premature
+s0809;normal;0;0;0;Intracerebral hemorrhage;test;intracerebral hemorrhage
+s0810;normal;12;12;12;normal;test;normal
+s0811;normal;0;0;0;Infarct;test;infarct
+s0812;normal;29;29;29;normal;test;normal
+s0813;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0814;normal;24;24;24;Sturge-Weber-Syndrom;test;sturge-weber-syndrom
+s0815;normal;9;9;9;normal;test;normal
+s0816;normal;2;2;2;HIE;test;hypoxic ischemic encephalopathy
+s0817;normal;5;5;5;normal;test;normal
+s0818;normal;8;8;8;HIE;test;hypoxic ischemic encephalopathy
+s0819;normal;5;5;5;Hydrocephalus;test;hydrocephalus
+s0820;normal;0;0;0;HIE ;test;hypoxic ischemic encephalopathy
+s0821;normal;9;5;5;cerebellar atrophy;test;cerebellar atrophy
+s0822;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0823;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0824;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0825;normal;29;29;29;Ependymom;test;ependymoma
+s0826;normal;0;0;0;subararachnoidal hemorrhage;test;subarachnoid hemorrhage
+s0827;normal;0;0;0;subdurale hemorrhagy;test;subdural hemorrhage
+s0828;normal;0;0;0;HIE;test;hypoxic ischemic encephalopathy
+s0829;normal;17;17;17;Infarct;test;infarct
+s0830;normal;36;36;36;medulloblastoma;test;medulloblastoma
+s0831;normal;33;33;33;postoperative;test;postoperative
+s0832;normal;3;3;3;Meningitis;test;meningitis
+s0833;normal;9;9;9;Meningitis;test;meningitis

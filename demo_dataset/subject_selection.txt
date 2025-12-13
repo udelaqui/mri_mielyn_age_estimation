@@ -1,0 +1,9 @@
+3 subjects from each of the meta-classes from the test split was selected to form the demo dataset:
+Label - Meta-Class - Subject ID
+0 - Normal - s0796, s0787, s0815
+1 - HIE - s0781, s0785, s0789
+2 - Hydrocephalus - s0783, s0800, s0804
+3 - Hemorrhage-related - s0726, s0809, s0819
+4 - Prematurity-related - s0808, s0007, s0572
+5 - Infection/Inflammation - s0833, s0832, s0797
+6 - Abnormal Brain Structures - s0821, s0578, s0829

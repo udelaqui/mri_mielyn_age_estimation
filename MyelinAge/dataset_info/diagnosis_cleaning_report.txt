@@ -1,0 +1,197 @@
+=== DIAGNOSIS CLEANING REPORT ===
+
+Input: dataset/meta.csv
+Output CSV: dataset/meta_cleaned.csv
+
+---- ORIGINAL VALUE COUNTS (alphabetical) ----
+diagnosis
+Arachnoidal cyst                             3
+Arnold Chiari Malformation                   3
+Brachycephaly                                1
+Congenital CMV                               1
+Congenital CMV infection                     2
+Corpus callosum agenesis                     4
+Crouzon syndrome                             1
+DNET                                         2
+Dandy-Walker continuum                       1
+Ependymom                                    2
+GMB                                          2
+Gliotic foci                                 7
+HIE                                         45
+HIE                                          3
+HIE, cerebral oedeme                         2
+Hydrocephalus                               30
+Infarct                                     21
+Intracerebral hemorrhage                     7
+Leigh Syndrome                               2
+Macrocephaly                                 2
+Meningitis                                  17
+Meningocele                                  1
+Mithocondriopathy                            2
+Motion artefact                              2
+NF 1                                         1
+NF1                                          1
+Normal                                       1
+PVL                                          2
+Plagiocephaly                                2
+Polyneuropathy                               1
+Pons Gliom                                   1
+Premature, Infarct                           1
+Premature, PVL                               1
+Premature, PVL, Hydrocephalus                1
+Premature, PVL, hydrocephalus                1
+Septooptic dysplasy                          1
+Sturge-Weber-Syndrom                         1
+Tumor                                        1
+VP shunt Hydrocephalus                       1
+brain oedem                                  6
+cerebellar atrophy                           1
+cerebellar calcification                     1
+cerebral atrophy                             9
+cerebral atrophy, hydrocephalus              1
+cerebral/cerebellar atrophy                  1
+cranial fascitis                             1
+craniosynostosis                             1
+encephalocele                                1
+encephalomalasy                              3
+encephalopathy (biliribun)                   1
+focal cortical dysplasia                     1
+heterotopia                                  6
+infarct                                      1
+intraventricular hemorrhage                  1
+macrocephaly                                 3
+medulloblastoma                              1
+melanin deposition                           1
+neuroectodermal tumor                        1
+normal                                     565
+polymicroglia                                5
+postoperative                                4
+premature                                    9
+premature, HIE                               6
+premature, Polymicrogyria                    1
+premature, hydrocephalus                     4
+premature, infarct                           1
+premature, intraventricular hemorrhage       2
+pylocytic astrocytom                         1
+searing injuries                             1
+subararachnoidal hemorrhage                  3
+subdural hygrom                              2
+subdurale hemorrhagy                         8
+
+---- CLEANED VALUE COUNTS (alphabetical) ----
+diagnosis_clean
+arachnoidal cyst                                 3
+arnold-chiari malformation                       3
+brachycephaly                                    1
+cerebellar atrophy                               1
+cerebellar calcification                         1
+cerebral + cerebellar atrophy                    1
+cerebral atrophy                                 9
+cerebral atrophy + hydrocephalus                 1
+congenital cmv                                   3
+corpus callosum agenesis                         4
+cranial fascitis                                 1
+craniosynostosis                                 1
+crouzon syndrome                                 1
+dandy-walker continuum                           1
+dnet                                             2
+edema                                            6
+encephalocele                                    1
+encephalomalacia                                 3
+encephalopathy (biliribun)                       1
+ependymoma                                       2
+focal cortical dysplasia                         1
+glioblastoma                                     2
+gliotic foci                                     7
+heterotopia                                      6
+hydrocephalus                                   31
+hypoxic ischemic encephalopathy                 48
+hypoxic ischemic encephalopathy + edema          2
+infarct                                         22
+intracerebral hemorrhage                         7
+intraventricular hemorrhage                      1
+leigh syndrome                                   2
+macrocephaly                                     5
+medulloblastoma                                  1
+melanin deposition                               1
+meningitis                                      17
+meningocele                                      1
+mitochondriopathy                                2
+motion artifact                                  2
+neuroectodermal tumor                            1
+neurofibromatosis type 1                         2
+normal                                         566
+pilocytic astrocytoma                            1
+plagiocephaly                                    2
+polymicrogyria                                   5
+polyneuropathy                                   1
+pons glioma                                      1
+postoperative                                    4
+premature                                        9
+premature + hydrocephalus                        4
+premature + hypoxic ischemic encephalopathy      6
+premature + infarct                              2
+premature + intraventricular hemorrhage          2
+premature + polymicrogyria                       1
+premature + pvl                                  1
+premature + pvl + hydrocephalus                  2
+pvl                                              2
+searing injuries                                 1
+septooptic dysplasia                             1
+sturge-weber-syndrom                             1
+subarachnoid hemorrhage                          3
+subdural hemorrhage                              8
+subdural hygroma                                 2
+tumor                                            1
+
+---- EXAMPLES OF CHANGES (first 50, alphabetical) ----
+Arachnoidal cyst  -->  arachnoidal cyst
+Arachnoidal cyst  -->  arachnoidal cyst
+Arachnoidal cyst  -->  arachnoidal cyst
+Arnold Chiari Malformation  -->  arnold-chiari malformation
+Arnold Chiari Malformation  -->  arnold-chiari malformation
+Arnold Chiari Malformation  -->  arnold-chiari malformation
+Brachycephaly  -->  brachycephaly
+cerebral/cerebellar atrophy  -->  cerebral + cerebellar atrophy
+cerebral atrophy, hydrocephalus  -->  cerebral atrophy + hydrocephalus
+Congenital CMV  -->  congenital cmv
+Congenital CMV infection  -->  congenital cmv
+Congenital CMV infection  -->  congenital cmv
+Corpus callosum agenesis  -->  corpus callosum agenesis
+Corpus callosum agenesis  -->  corpus callosum agenesis
+Corpus callosum agenesis  -->  corpus callosum agenesis
+Corpus callosum agenesis  -->  corpus callosum agenesis
+Crouzon syndrome  -->  crouzon syndrome
+Dandy-Walker continuum  -->  dandy-walker continuum
+DNET  -->  dnet
+DNET  -->  dnet
+brain oedem  -->  edema
+brain oedem  -->  edema
+brain oedem  -->  edema
+brain oedem  -->  edema
+brain oedem  -->  edema
+brain oedem  -->  edema
+encephalomalasy  -->  encephalomalacia
+encephalomalasy  -->  encephalomalacia
+encephalomalasy  -->  encephalomalacia
+Ependymom  -->  ependymoma
+Ependymom  -->  ependymoma
+GMB  -->  glioblastoma
+GMB  -->  glioblastoma
+Gliotic foci  -->  gliotic foci
+Gliotic foci  -->  gliotic foci
+Gliotic foci  -->  gliotic foci
+Gliotic foci  -->  gliotic foci
+Gliotic foci  -->  gliotic foci
+Gliotic foci  -->  gliotic foci
+Gliotic foci  -->  gliotic foci
+Hydrocephalus  -->  hydrocephalus
+Hydrocephalus  -->  hydrocephalus
+Hydrocephalus  -->  hydrocephalus
+Hydrocephalus  -->  hydrocephalus
+Hydrocephalus  -->  hydrocephalus
+Hydrocephalus  -->  hydrocephalus
+Hydrocephalus  -->  hydrocephalus
+Hydrocephalus  -->  hydrocephalus
+Hydrocephalus  -->  hydrocephalus
+Hydrocephalus  -->  hydrocephalus

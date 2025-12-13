@@ -205,3 +205,20 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+# From Project
+/dataset
+/logs
+/MyelinAge/data_prepared/brainage/data
+
+# lightning / training outputs
+lightning_results/
+**/events.out.tfevents*
+**/lightning_logs/
+
+# checkpoints / weights
+*.ckpt
+*.pt
+
+MyelinAge/.git_old/
